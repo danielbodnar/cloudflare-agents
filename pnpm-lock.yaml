@@ -13331,7 +13331,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-agent-negotiate@1.1.0:
@@ -13751,7 +13751,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.4:
-    resolution: {integrity: sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==}
+    resolution: {integrity: sha512-2izliNaLoHrLDWLPwF7PAo2FnJQ5Dsw06JvZ3G2NWTt07RgO+FSB3J7msCfyk+YMA45L7mfq8AXf/a/CBMw9WQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.4/591bd799-8b5c-4349-8921-859195efcc13/8a0f80ee-ed5a-4674-a364-52586936caf0/shell-quote-1.8.4.tgz}
     engines: {node: '>= 0.4'}
 
   sherif-darwin-arm64@1.12.0:
